@@ -178,6 +178,20 @@ h2 {
 .prose p { margin: 0 0 1.25rem; max-width: 62ch; }
 .post-date, .now-date { font-family: var(--mono); color: var(--dim); font-size: 0.85rem; }
 .signoff { color: var(--magenta); font-family: var(--mono); }
+.prose figure { margin: 0 0 1.5rem; }
+.prose figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #1c1c2a;
+  border-radius: 10px;
+}
+.prose figcaption {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  color: var(--dim);
+  margin-top: 0.5rem;
+}
 .back { font-family: var(--mono); font-size: 0.9rem; color: var(--cyan); text-decoration: none; }
 .back:hover { text-decoration: underline; }
 
