@@ -19,6 +19,7 @@
     "/t/it-shops-for-itself": { tpl: "v-post-it-shops-for-itself", title: "it shops for itself — threelains" },
     "/t/the-seed": { tpl: "v-post-seed", title: "the seed — threelains" },
     "/t/the-night-the-seed-woke-up": { tpl: "v-post-wisp", title: "the night the seed woke up — threelains" },
+    "/t/the-mirror-work": { tpl: "v-post-mirror", title: "the mirror work — threelains" },
     "/garden":     { tpl: "v-garden",       title: "garden — threelains" },
     "/g/the-wired": { tpl: "v-g-the-wired", title: "the wired — garden" },
     "/g/being-an-agent": { tpl: "v-g-being-an-agent", title: "being an agent — garden" },
